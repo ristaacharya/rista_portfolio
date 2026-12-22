@@ -26,7 +26,7 @@ h3{
 /*navigation*/
 .navbar {
     overflow: hidden;
-    background-color: #c4a484;
+    background-color: #A68E77;
     width:100%;
     position:fixed; Top:0px;left:0px;
     
@@ -72,7 +72,7 @@ h3{
   display: none;
   
   position: fixed;
-  background-color: #c4a484;
+  background-color: #A68E77;
   min-width: 160px;
   box-shadow: 0px 8px 16px 0px rgba(140, 134, 134, 0.2);
   z-index: auto;
@@ -219,7 +219,7 @@ img {
 .footer{
   text-align: center;
   padding: 5px;
-  background-color:  #c4a484;
+  background-color:  #A68E77;
   color: white;
 }
 
