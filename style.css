@@ -259,9 +259,9 @@ body{
   height: auto;
   overflow: visible;
 }
-.navbar .logo{
-  fontfamily: Georgia, serif;
-  font-size: 30px;
+.navbar h3{
+  font-family: Georgia, serif;
+  font-size: 44px;
   font-weight:normal;
   color: #f1e7da;
   letter-spacing: 1px;
