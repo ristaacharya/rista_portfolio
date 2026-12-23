@@ -260,8 +260,9 @@ body{
   overflow: visible;
 }
 .navbar .logo{
-  fontfamily: Georgia, serif;
-  font-size: 28px;
+  fontfamily: 'Courier New', monospace;
+  font-size: 30px;
+  font-weight:normal;
   color: #f1e7da;
   text-align: center;
   margin: 10px 16px;
@@ -269,7 +270,8 @@ body{
 .navbar .logo span{
   display: block;
   font-family: 'Segoe Script', 'Snell Roundhand' , cursive;
-  font-size: 22px;
+  font-size: 14px;
+  font-weight:300;
 }
 a {
   color: #6f4e37;
