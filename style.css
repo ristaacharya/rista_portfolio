@@ -125,8 +125,9 @@ h3{
 }
 
 .descriptions-heading{
-  font-size: 20px;  
-  color: white;
+  font-size: 36px;  
+  color: #6f4e37;
+  font-weight: bold;
   padding:40px;
   background-color: inherit;
   font-family: fantasy;
@@ -222,6 +223,9 @@ img {
   padding: 5px;
   background-color:  #7a543a;
   color: white;
+}
+.footer a{ 
+  color: #f1e7da;
 }
 
 .icon{
