@@ -259,6 +259,7 @@ body{
 .navbar{
   height: auto;
   overflow: visible;
+  padiing-top: 20px;
 }
 .navbar h3{
   font-family: Georgia, serif;
