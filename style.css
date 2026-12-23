@@ -29,13 +29,13 @@ h3{
     background-color: #7a543a;
     width:100%;
     position:fixed; Top:0px;left:0px;
-    
+    text-align:right;
     height: 100px;
     z-index: 1;
 }
    
 .navbar a,.dropdown-content a { /* links*/
-    display: block;
+    display: inline-block;
     float: left;
     font-size: 16px;
     color: white;
@@ -52,7 +52,7 @@ h3{
 
 /*drop down*/
 .dropdown{
-    float: right;
+    display: inline-block;
     overflow: none;
     
   }
@@ -73,7 +73,7 @@ h3{
   
   position: fixed;
   background-color: #7a543a;
-  min-width: 160px;
+  width: 160px;
   box-shadow: 0px 8px 16px 0px rgba(140, 134, 134, 0.2);
   z-index: auto;
 }
@@ -265,7 +265,10 @@ body{
   font-weight:normal;
   color: #f1e7da;
   letter-spacing: 1px;
+  float: left;
+  margin: 10px 16px;
 }
+
 a {
   color: #6f4e37;
 }
