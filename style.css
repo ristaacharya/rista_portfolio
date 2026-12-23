@@ -36,7 +36,6 @@ h3{
    
 .navbar a,.dropdown-content a { /* links*/
     display: inline-block;
-    float: left;
     font-size: 16px;
     color: white;
     text-align: center;
