@@ -278,4 +278,6 @@ a {
 .image img, .box img { border-radius: 15px; }
 .image img { width: 100%; }
 .footer img { width: 30px; }
+.dropdown-content { right: 0; }
+.image img { height: 380px; object-fit: cover; }
 /*Al page*
