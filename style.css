@@ -274,14 +274,15 @@ body{
 a {
   color: #6f4e37;
 }
-.image { width: 350px; max-width: 100%; }
-.image img { width: 100%; height: 380px; object-fit: cover; border-radius: 15px; }
-img[src="Photos_p/me.jpeg"], img[src="Photos_p/award.jpeg"] { height: 320px; }
+.main .container { max-width: 900px; margin: 30px auto; gap: 40px; }
+.image { flex: 0 1 320px; min-width: 180px; max-width: 100%; }
+.image img { width: 100%; height: auto; max-height: 380px; object-fit: contain; border-radius: 15px; }
+.text { flex: 1; }
+.button, .change { background-color: #6f4e37; color: white; }
 .box { display: flow-root; }
 .box img { border-radius: 15px; }
 .me { width: 180px; margin-right: 20px; }
-.me img { width: 180px; height: 230px; object-fit: cover; }
+.me img { width: 180px; }
 .footer img { width: 30px; }
 .dropdown-content { right: 0; }
-
-img[src="Photos_p/school_project.jpeg"], img[src="Photos_p/gap.png"], img[src="Photos_p/group_project.png"] { height: auto; }
+@media (max-width: 700px) { .main .container { flex-direction: column; } }
