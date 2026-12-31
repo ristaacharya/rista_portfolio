@@ -283,5 +283,5 @@ img[src="Photos_p/me.jpeg"], img[src="Photos_p/award.jpeg"] { height: 320px; }
 .me img { width: 180px; height: 230px; object-fit: cover; }
 .footer img { width: 30px; }
 .dropdown-content { right: 0; }
-img[src="Photos_p/group_project.png"] { min-width: 450px; max-width: 100%; }
+
 img[src="Photos_p/school_project.jpeg"], img[src="Photos_p/gap.png"], img[src="Photos_p/group_project.png"] { height: auto; }
