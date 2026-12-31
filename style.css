@@ -274,15 +274,17 @@ body{
 a {
   color: #6f4e37;
 }
-.main .container { max-width: 900px; margin: 30px auto; gap: 40px; }
-.image { flex: 0 1 320px; min-width: 180px; max-width: 100%; }
-.image img { width: 100%; height: auto; max-height: 380px; object-fit: contain; border-radius: 15px; }
+.main .container { max-width: 1000px; margin: 30px auto; gap: 40px; }
+.image { flex: 0 0 360px; max-width: 100%; }
+.image img { width: 100%; height: auto; max-height: 450px; object-fit: contain; border-radius: 15px; }
+.container { flex-wrap: wrap; justify-content: center; }
+.container > div:not(.image) { flex: 1 1 0; min-width: 260px; }
 .text { flex: 1; }
 .button, .change { background-color: #6f4e37; color: white; }
 .box { display: flow-root; }
 .box img { border-radius: 15px; }
-.me { width: 180px; margin-right: 20px; }
-.me img { width: 180px; }
+.me { width: 240px; margin-right: 20px; }
+.me img { width: 240px; }
 .footer img { width: 30px; }
 .dropdown-content { right: 0; }
 @media (max-width: 700px) { .main .container { flex-direction: column; } }
