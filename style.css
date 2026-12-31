@@ -274,4 +274,8 @@ body{
 a {
   color: #6f4e37;
 }
+.image { width: 350px; max-width: 100%; height: auto; }
+.image img, .box img { border-radius: 15px; }
+.image img { width: 100%; }
+.footer img { width: 30px; }
 /*Al page*
