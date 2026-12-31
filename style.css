@@ -274,12 +274,12 @@ body{
 a {
   color: #6f4e37;
 }
-.image { width: 350px; max-width: 100%; height: auto; }
-.image img, .box img { border-radius: 15px; }
-.image img { width: 100%; }
-.footer img { width: 30px; }
-.dropdown-content { right: 0; }
-.image img { height: 380px; object-fit: cover; }
+.image { width: 350px; max-width: 100%; }
+.image img { width: 100%; height: 380px; object-fit: cover; border-radius: 15px; }
 img[src="Photos_p/me.jpeg"], img[src="Photos_p/award.jpeg"] { height: 320px; }
 .box { display: flow-root; }
-/*Al page*
+.box img { border-radius: 15px; }
+.me { width: 180px; margin-right: 20px; }
+.me img { width: 180px; height: 230px; object-fit: cover; }
+.footer img { width: 30px; }
+.dropdown-content { right: 0; }
