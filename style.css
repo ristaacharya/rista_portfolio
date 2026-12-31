@@ -281,4 +281,5 @@ a {
 .dropdown-content { right: 0; }
 .image img { height: 380px; object-fit: cover; }
 img[src="Photos_p/me.jpeg"], img[src="Photos_p/award.jpeg"] { height: 320px; }
+.box { display: flow-root; }
 /*Al page*
